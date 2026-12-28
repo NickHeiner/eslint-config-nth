@@ -40,6 +40,7 @@ const baseRules = {
   'no-param-reassign': 'warn',
   'no-return-assign': 'error',
   'no-return-await': 'warn',
+  'no-sequences': ['error', { allowInParentheses: false }],
   'no-unmodified-loop-condition': 'warn',
   'no-useless-call': 'error',
   'no-useless-return': 'warn',
